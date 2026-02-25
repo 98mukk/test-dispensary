@@ -1,0 +1,73 @@
+{
+  "business_name": "sparkddd",
+  "niche": "store",
+  "tagline": "Your trusted store partner.",
+  "colors": {
+    "primary": "#2563eb",
+    "secondary": "#1e293b",
+    "accent": "#f59e0b"
+  },
+  "phone": "(555) 000-0000",
+  "address": "123 Main Street, Anytown, USA",
+  "hours": "Mon-Fri 9am-5pm",
+  "socials": {},
+  "services": [
+    {
+      "name": "Consultation",
+      "description": "Free initial consultation to discuss your store needs.",
+      "price": "Free"
+    },
+    {
+      "name": "Standard Service",
+      "description": "Our core store service tailored to your requirements.",
+      "price": "Contact us"
+    },
+    {
+      "name": "Premium Package",
+      "description": "Comprehensive store package with priority support.",
+      "price": "Contact us"
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Happy Customer",
+      "quote": "sparkddd provides outstanding store service. Highly recommended!",
+      "rating": 5
+    },
+    {
+      "name": "Loyal Client",
+      "quote": "We've been using sparkddd for years. Always professional and reliable.",
+      "rating": 5
+    },
+    {
+      "name": "New Fan",
+      "quote": "Just discovered sparkddd and I'm already impressed. Great experience!",
+      "rating": 4
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How do I book an appointment?",
+      "answer": "Call us or use the booking link on our website to schedule a time that works for you."
+    },
+    {
+      "question": "What areas do you serve?",
+      "answer": "We serve the local area and surrounding communities. Contact us for specifics."
+    },
+    {
+      "question": "Do you offer free consultations?",
+      "answer": "Yes! Reach out to schedule a free initial consultation."
+    }
+  ],
+  "images": [],
+  "modules": {
+    "hero": true,
+    "services": true,
+    "pricing": true,
+    "reviews": true,
+    "faq": true,
+    "gallery": false,
+    "contact": true,
+    "booking": false
+  }
+}
